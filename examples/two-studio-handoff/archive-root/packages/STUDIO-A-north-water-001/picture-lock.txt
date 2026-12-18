@@ -1,0 +1,8 @@
+title: North Water
+cut: v7
+runtime: 00:11:06:12
+rate: 24
+codec: 422 HQ intra-frame
+raster: 1998x1080
+audio: stereo reference at -18 LUFS
+showcase_deadline: 2026-05-01

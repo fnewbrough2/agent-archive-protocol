@@ -1,0 +1,6 @@
+title: North Water
+cut: v7
+grade: pass-2
+display: P3-D65
+peak_nits: 100
+master: STUDIO-A-north-water-picture-v7-grade2.mov
